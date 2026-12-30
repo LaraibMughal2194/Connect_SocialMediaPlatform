@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONNECT | Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">CONNECT.</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<div class="auth-card">
+  <h2>Create Your Account</h2>
+
+  <form id="signupForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="email" placeholder="Email Address" required>
+    <input type="password" id="password" placeholder="Password (minimum 6 characters)" minlength="6" required>
+    <button type="submit">Create Account</button>
+  </form>
+
+  <p id="authMessage"></p>
+  <p>Already have an account? <a href="login.html">Login</a></p>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
