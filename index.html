@@ -3,38 +3,94 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CONNECT | Social Media</title>
+<title>CONNECT | Social Network</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="navbar">
-  <a href="index.html" class="logo">CONNECT.</a>
+  <a href="index.html" class="logo">CONNECT<span>.</span></a>
   <nav>
     <a href="index.html">Home</a>
-    <a href="profile.html">Profile</a>
+    <a href="profile.html">My Profile</a>
     <a href="login.html" id="authLink">Login</a>
   </nav>
 </header>
 
-<main class="container">
-  <section class="welcome">
-    <h1>Connect with the world.</h1>
-    <p>Share your moments, ideas and stories.</p>
-  </section>
+<div class="dashboard">
 
-  <section class="create-post">
-    <h2>Create a Post</h2>
-    <textarea id="postContent" placeholder="What's on your mind?"></textarea>
-    <button id="publishPost">Publish Post</button>
-    <p id="postMessage"></p>
-  </section>
+  <aside class="sidebar">
+    <h3>MENU</h3>
+    <a href="index.html">⌂ &nbsp; Home</a>
+    <a href="profile.html">◉ &nbsp; My Profile</a>
+    <a href="profile.html">♡ &nbsp; My Posts</a>
+    <a href="signup.html">＋ &nbsp; Join CONNECT</a>
 
-  <section class="feed">
-    <h2>Latest Posts</h2>
-    <div id="postsContainer">Loading posts...</div>
-  </section>
-</main>
+    <div class="sidebar-bottom">
+      <p>CONNECT.</p>
+      <small>Connect. Share. Inspire.</small>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <section class="welcome">
+      <div>
+        <span class="eyebrow">YOUR SOCIAL SPACE</span>
+        <h1>Connect with the world.</h1>
+        <p>Share your thoughts. Discover new perspectives.</p>
+      </div>
+      <div class="welcome-icon">✦</div>
+    </section>
+
+    <section class="create-post">
+      <div class="section-heading">
+        <h2>Create a Post</h2>
+        <span>SHARE YOUR THOUGHTS</span>
+      </div>
+
+      <textarea id="postContent"
+        placeholder="What's on your mind today?"></textarea>
+
+      <div class="post-footer">
+        <span>✦ Share something meaningful</span>
+        <button id="publishPost">Publish Post ↗</button>
+      </div>
+
+      <p id="postMessage"></p>
+    </section>
+
+    <section class="feed">
+      <div class="section-heading">
+        <h2>Community Feed</h2>
+        <span>WHAT'S HAPPENING</span>
+      </div>
+
+      <div id="postsContainer">
+        Loading posts...
+      </div>
+    </section>
+
+  </main>
+
+  <aside class="right-sidebar">
+    <div class="community-card">
+      <div class="community-icon">✦</div>
+      <h3>Welcome to CONNECT</h3>
+      <p>A place to express yourself, discover ideas and build meaningful connections.</p>
+      <a href="signup.html">Join Community →</a>
+    </div>
+
+    <div class="info-card">
+      <h3>About CONNECT</h3>
+      <p>A modern social networking platform built for sharing and connecting.</p>
+      <div class="info-line">● &nbsp; Connect with people</div>
+      <div class="info-line">● &nbsp; Share your ideas</div>
+      <div class="info-line">● &nbsp; Build your community</div>
+    </div>
+  </aside>
+
+</div>
 
 <footer>
   <p>© 2026 CONNECT. All rights reserved.</p>
