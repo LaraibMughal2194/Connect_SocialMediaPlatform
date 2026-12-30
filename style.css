@@ -1,129 +1,340 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: Arial, sans-serif;
 }
 
 body {
-  background: #f3f5f9;
-  color: #202638;
+  font-family: 'Inter', sans-serif;
+  background: #f4f6fb;
+  color: #18233b;
 }
 
 .navbar {
-  background: #172554;
-  color: white;
-  padding: 18px 7%;
+  height: 76px;
+  background: #101d38;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
+  justify-content: space-between;
+  padding: 0 6%;
 }
 
 .logo {
+  font-size: 27px;
+  font-weight: 800;
   color: white;
-  font-size: 25px;
-  font-weight: bold;
   text-decoration: none;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: #60a5fa;
 }
 
 nav {
   display: flex;
-  gap: 22px;
+  gap: 30px;
 }
 
 nav a {
-  color: white;
+  color: #dce5f5;
   text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
 }
 
-.container {
-  max-width: 850px;
+nav a:hover {
+  color: #60a5fa;
+}
+
+.dashboard {
+  max-width: 1450px;
   margin: 35px auto;
-  padding: 0 18px;
+  padding: 0 30px;
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr) 250px;
+  gap: 25px;
+  align-items: start;
+}
+
+.sidebar, .community-card, .info-card,
+.create-post, .post {
+  background: white;
+  border: 1px solid #e8edf5;
+  border-radius: 15px;
+}
+
+.sidebar {
+  padding: 24px 17px;
+  min-height: 390px;
+  position: relative;
+}
+
+.sidebar h3 {
+  font-size: 11px;
+  color: #94a3b8;
+  letter-spacing: 2px;
+  margin: 5px 10px 20px;
+}
+
+.sidebar > a {
+  display: block;
+  text-decoration: none;
+  color: #475569;
+  padding: 14px 11px;
+  border-radius: 9px;
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.sidebar > a:hover {
+  background: #edf4ff;
+  color: #2563eb;
+}
+
+.sidebar-bottom {
+  border-top: 1px solid #edf0f5;
+  margin-top: 35px;
+  padding: 20px 10px;
+}
+
+.sidebar-bottom p {
+  font-weight: 800;
+  color: #172554;
+}
+
+.sidebar-bottom small {
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+.main-content {
+  min-width: 0;
 }
 
 .welcome {
-  background: #dbeafe;
-  padding: 35px;
-  border-radius: 14px;
+  min-height: 200px;
+  background: linear-gradient(120deg, #142747, #244b80);
+  color: white;
+  border-radius: 17px;
+  padding: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   margin-bottom: 25px;
 }
 
-.welcome h1 {
-  font-size: 30px;
-  margin-bottom: 10px;
+.eyebrow {
+  color: #93c5fd;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
 }
 
-.create-post, .post, .auth-card, .profile-card {
-  background: white;
-  padding: 24px;
-  border-radius: 13px;
-  margin-bottom: 22px;
-  box-shadow: 0 3px 15px #0000000d;
+.welcome h1 {
+  font-size: clamp(23px, 3vw, 34px);
+  margin: 15px 0 10px;
+  letter-spacing: -1px;
+}
+
+.welcome p {
+  color: #cbd9eb;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.welcome-icon {
+  font-size: 65px;
+  color: #93c5fd;
+  padding: 10px;
+}
+
+.create-post {
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  font-size: 17px;
+}
+
+.section-heading span {
+  color: #94a3b8;
+  font-size: 9px;
+  letter-spacing: 1px;
+  font-weight: 700;
 }
 
 textarea, input {
   width: 100%;
-  padding: 13px;
-  margin: 12px 0;
-  border: 1px solid #d5d9e2;
-  border-radius: 8px;
-  font-size: 15px;
+  padding: 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+  margin: 10px 0;
+  background: #fafcff;
 }
 
 textarea {
-  min-height: 100px;
+  min-height: 105px;
   resize: vertical;
 }
 
+textarea:focus, input:focus {
+  border-color: #60a5fa;
+}
+
 button {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 19px;
   background: #2563eb;
   color: white;
-  border: none;
-  padding: 12px 20px;
-  border-radius: 8px;
+  font-weight: 600;
   cursor: pointer;
-  font-weight: bold;
 }
 
 button:hover {
   background: #1d4ed8;
 }
 
+button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.post-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.post-footer span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.feed > .section-heading {
+  margin-bottom: 18px;
+}
+
+.post {
+  padding: 23px;
+  margin-bottom: 18px;
+  overflow-wrap: anywhere;
+}
+
 .post h3 {
-  margin-bottom: 10px;
+  font-size: 15px;
+  margin-bottom: 12px;
+  color: #172554;
 }
 
 .post p {
-  line-height: 1.6;
-  overflow-wrap: anywhere;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #475569;
 }
 
 .post-actions {
   display: flex;
-  gap: 12px;
-  margin-top: 15px;
-  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 17px;
+}
+
+.post-actions button {
+  font-size: 11px;
+  padding: 9px 14px;
 }
 
 .comment-box {
   margin-top: 15px;
+  border-top: 1px solid #edf0f5;
 }
 
 .comment {
-  padding: 9px;
-  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 12px !important;
 }
 
-.auth-card {
-  max-width: 420px;
-  margin: 60px auto;
+.right-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.community-card, .info-card {
+  padding: 22px;
+}
+
+.community-icon {
+  width: 42px;
+  height: 42px;
+  background: #eaf2ff;
+  color: #2563eb;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.community-card h3, .info-card h3 {
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.community-card p, .info-card p {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.community-card a {
+  text-decoration: none;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.info-line {
+  font-size: 11px;
+  color: #64748b;
+  margin-top: 13px;
+}
+
+.auth-card, .profile-card {
+  max-width: 430px;
+  margin: 65px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px #0000000a;
 }
 
 .auth-card h2 {
-  margin-bottom: 15px;
+  margin-bottom: 18px;
+}
+
+.auth-card p {
+  font-size: 13px;
+  margin-top: 15px;
 }
 
 .auth-card a {
@@ -136,17 +347,70 @@ button:hover {
 
 footer {
   text-align: center;
-  padding: 25px;
-  color: #777;
+  padding: 30px;
+  color: #94a3b8;
+  font-size: 11px;
 }
 
 #postMessage, #authMessage {
   margin-top: 12px;
-  color: #dc2626;
+  font-size: 12px;
 }
 
-@media (max-width: 600px) {
-  .navbar { padding: 16px; }
-  .welcome h1 { font-size: 24px; }
-  .container { margin-top: 20px; }
+@media(max-width: 1050px) {
+  .dashboard {
+    grid-template-columns: 180px minmax(0, 1fr);
+  }
+
+  .right-sidebar {
+    display: none;
+  }
+}
+
+@media(max-width: 650px) {
+  .navbar {
+    height: auto;
+    padding: 20px;
+    flex-direction: column;
+    gap: 17px;
+  }
+
+  nav {
+    gap: 18px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .dashboard {
+    display: block;
+    padding: 0 15px;
+    margin: 20px auto;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .welcome {
+    padding: 25px 20px;
+    min-height: 170px;
+  }
+
+  .welcome-icon {
+    font-size: 35px;
+  }
+
+  .create-post {
+    padding: 19px;
+  }
+
+  .post {
+    padding: 18px;
+  }
+
+  .section-heading span {
+    font-size: 8px;
+  }
 }
