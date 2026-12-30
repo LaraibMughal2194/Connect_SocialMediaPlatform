@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CONNECT | Social Media</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">CONNECT.</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="login.html" id="authLink">Login</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="welcome">
+    <h1>Connect with the world.</h1>
+    <p>Share your moments, ideas and stories.</p>
+  </section>
+
+  <section class="create-post">
+    <h2>Create a Post</h2>
+    <textarea id="postContent" placeholder="What's on your mind?"></textarea>
+    <button id="publishPost">Publish Post</button>
+    <p id="postMessage"></p>
+  </section>
+
+  <section class="feed">
+    <h2>Latest Posts</h2>
+    <div id="postsContainer">Loading posts...</div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 CONNECT. All rights reserved.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
