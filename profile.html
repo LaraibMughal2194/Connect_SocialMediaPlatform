@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONNECT | Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">CONNECT.</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="login.html" id="authLink">Login</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="profile-card">
+    <h1 id="profileName">My Profile</h1>
+    <p id="profileEmail"></p>
+    <button id="logoutButton">Logout</button>
+  </section>
+
+  <section class="feed">
+    <h2>My Posts</h2>
+    <div id="myPosts">Loading posts...</div>
+  </section>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
